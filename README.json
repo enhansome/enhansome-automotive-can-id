@@ -15,11 +15,11 @@
             "id": 92912604,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T23:07:40Z",
+            "last_commit": "2026-11-28T04:19:38Z",
             "open_issues": 392,
             "owner": "commaai",
             "repo": "opendbc",
-            "stars": 3605,
+            "stars": 3606,
             "topics": [
               "automotive",
               "can",
@@ -41,8 +41,8 @@
             "id": 163530292,
             "language": "HTML",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T17:22:58Z",
-            "open_issues": 52,
+            "last_commit": "2026-11-28T03:23:09Z",
+            "open_issues": 51,
             "owner": "rusefi",
             "repo": "rusefi_documentation",
             "stars": 70,
@@ -1748,7 +1748,7 @@
             "open_issues": 19,
             "owner": "joshwardell",
             "repo": "model3dbc",
-            "stars": 420,
+            "stars": 421,
             "topics": []
           },
           "first_seen": "2026-08-28T23:05:36.776Z"
@@ -2120,7 +2120,7 @@
                     "id": 93888796,
                     "language": "Vue",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-09-27T19:31:48Z",
+                    "last_commit": "2026-11-27T22:11:25Z",
                     "open_issues": 84,
                     "owner": "EVNotify",
                     "repo": "EVNotify",
@@ -2220,11 +2220,11 @@
             "id": 92912604,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T23:07:40Z",
+            "last_commit": "2026-11-28T04:19:38Z",
             "open_issues": 392,
             "owner": "commaai",
             "repo": "opendbc",
-            "stars": 3605,
+            "stars": 3606,
             "topics": [
               "automotive",
               "can",
@@ -2744,7 +2744,7 @@
             "open_issues": 6,
             "owner": "iDoka",
             "repo": "awesome-canbus",
-            "stars": 3589,
+            "stars": 3591,
             "topics": [
               "automotive",
               "automotive-security",
@@ -2816,7 +2816,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:08:51.773Z",
+    "last_updated": "2026-11-28T21:05:45.207Z",
     "original_repository_info": {
       "archived": false,
       "description": ":tractor: Collect of CAN IDs and its payloads for various car brands/models in one place. Might be useful  for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.",
