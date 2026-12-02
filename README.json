@@ -15,11 +15,11 @@
             "id": 92912604,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:38:19Z",
-            "open_issues": 415,
+            "last_commit": "2026-12-02T08:40:17Z",
+            "open_issues": 419,
             "owner": "commaai",
             "repo": "opendbc",
-            "stars": 3610,
+            "stars": 3614,
             "topics": [
               "automotive",
               "can",
@@ -587,7 +587,7 @@
                 "open_issues": 2,
                 "owner": "roncapat",
                 "repo": "Ford-Fiesta-MK5-MS-CAN-bus",
-                "stars": 52,
+                "stars": 54,
                 "topics": [
                   "automotive",
                   "canbus",
@@ -1420,7 +1420,7 @@
                 "open_issues": 0,
                 "owner": "dalathegreat",
                 "repo": "leaf_can_bus_messages",
-                "stars": 235,
+                "stars": 236,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:05:36.776Z"
@@ -2220,11 +2220,11 @@
             "id": 92912604,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:38:19Z",
-            "open_issues": 415,
+            "last_commit": "2026-12-02T08:40:17Z",
+            "open_issues": 419,
             "owner": "commaai",
             "repo": "opendbc",
-            "stars": 3610,
+            "stars": 3614,
             "topics": [
               "automotive",
               "can",
@@ -2392,7 +2392,7 @@
                 "open_issues": 2,
                 "owner": "Alfaa123",
                 "repo": "Volvo-CAN-Gauge",
-                "stars": 142,
+                "stars": 143,
                 "topics": [
                   "can-bus",
                   "car-hack",
@@ -2420,7 +2420,7 @@
                 "open_issues": 2,
                 "owner": "Alfaa123",
                 "repo": "Volvo-CAN-Gauge",
-                "stars": 142,
+                "stars": 143,
                 "topics": [
                   "can-bus",
                   "car-hack",
@@ -2448,7 +2448,7 @@
                 "open_issues": 2,
                 "owner": "Alfaa123",
                 "repo": "Volvo-CAN-Gauge",
-                "stars": 142,
+                "stars": 143,
                 "topics": [
                   "can-bus",
                   "car-hack",
@@ -2744,7 +2744,7 @@
             "open_issues": 8,
             "owner": "iDoka",
             "repo": "awesome-canbus",
-            "stars": 3594,
+            "stars": 3599,
             "topics": [
               "automotive",
               "automotive-security",
@@ -2816,7 +2816,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:58:19.951Z",
+    "last_updated": "2026-12-02T11:52:45.326Z",
     "original_repository_info": {
       "archived": false,
       "description": ":tractor: Collect of CAN IDs and its payloads for various car brands/models in one place. Might be useful  for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.",
@@ -2828,7 +2828,7 @@
       "open_issues": 2,
       "owner": "iDoka",
       "repo": "awesome-automotive-can-id",
-      "stars": 1038,
+      "stars": 1039,
       "topics": [
         "automotive",
         "automotive-security",
